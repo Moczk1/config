@@ -16,13 +16,14 @@ sudo dnf clean all
 sudo dnf makecache
 
 
-# sudo dnf install kmodtool akmods mokutil openssl
+# sudo dnf install kmodtool akmods mokutil openssl kernel-devel-$(uname -r) 
 #
 # sudo dnf install akmod-nvidia
 #
 # sudo dnf install xorg-x11-drv-nvidia-cuda
 #
 # sudo dnf mark user akmod-nvidia
+# sudo akmods --force --kernels $(uname -r)
 
 modinfo -F version nvidia
 # 输出版本号比如
