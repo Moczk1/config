@@ -68,6 +68,11 @@ systemctl --user enable --now pipewire pipewire-pulse wireplumber --needed
 echo "---------------打开电源管理设置---------------"
 sudo pacman -S power-profiles-daemon --needed
 
+
+echo "---------------codex 的脚本安装方式---------------"
+curl -fsSL https://chatgpt.com/codex/install.sh | sh
+
+
 echo "---------------安装 蓝牙---------------"
 sudo pacman -S  bluez --needed
 sudo systemctl enable --now bluetooth 
